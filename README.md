@@ -17,3 +17,5 @@ A restaurant website built using HTML and CSS
 ## Author
 
 Elizabeth Deserama Hatta
+
+This is my first website published using GitHub Pages.
